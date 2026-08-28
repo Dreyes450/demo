@@ -1,0 +1,11 @@
+com\crm\incubadora\dao\ClienteDAO.class
+com\crm\incubadora\dao\UsuarioDAO.class
+com\crm\incubadora\model\Cliente.class
+com\crm\incubadora\view\MainForm$1.class
+com\crm\incubadora\config\EmailService$1.class
+com\crm\incubadora\config\Database.class
+com\crm\incubadora\view\LoginFrame.class
+com\crm\incubadora\config\EmailService.class
+com\crm\incubadora\view\MainForm.class
+com\crm\incubadora\model\Compra.class
+com\crm\incubadora\dao\CompraDAO.class
